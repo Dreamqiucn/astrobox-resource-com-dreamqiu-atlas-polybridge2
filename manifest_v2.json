@@ -1,0 +1,134 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.polybridge2",
+    "restype": "other",
+    "name": "桥梁建造师2",
+    "description": "一辆小车要到对岸，河道里还有船要过。你会把桥架得更高，还是让它在船靠近时从中间打开？\n\n从两岸的红色锚点开始，铺好路面，再用木材和钢材搭出支撑。桥面越长，预算越紧。点下试车，看车轮驶过时哪一段最吃力。要是车掉进了水里，就在断裂处定格，找出最先撑不住的那根杆件，回到图纸上改一笔再试。\n\n碰上需要通航的河段，试试把桥面分成两半，装上液压杆。让车先过，升桥放船，再落桥迎接下一辆车。能顺利通行之后，还可以拆掉多余的支撑，挑战更低的造价。\n\n本体包含 64 关战役、64 关挑战和 5 关练习，共 133 关。沙盒里还能自己安排车辆和地形，试一试那些看起来不太靠谱的设计。游戏采用横屏操作。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-pro-7.png",
+      "media/08-pro-8.png",
+      "media/09-narrow-1.png",
+      "media/10-narrow-2.png",
+      "media/11-narrow-3.png",
+      "media/12-narrow-4.png",
+      "media/13-narrow-5.png",
+      "media/14-narrow-6.png",
+      "media/15-narrow-7.png",
+      "media/16-narrow-8.png",
+      "media/17-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.polybridge2",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.1",
+      "file_name": "",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "降低启动时的内存占用，改善小米手环 11 偶尔无法打开游戏的问题。资源读取中断时会自动分段重试，内存紧张时仍可建桥和试车。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.1",
+      "file_name": "",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "降低启动时的内存占用，改善小米手环 11 偶尔无法打开游戏的问题。资源读取中断时会自动分段重试，内存紧张时仍可建桥和试车。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "降低启动时的内存占用，改善小米手环 11 偶尔无法打开游戏的问题。资源读取中断时会自动分段重试，内存紧张时仍可建桥和试车。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.1",
+      "file_name": "",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "降低启动时的内存占用，改善小米手环 11 偶尔无法打开游戏的问题。资源读取中断时会自动分段重试，内存紧张时仍可建桥和试车。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.1",
+      "file_name": "",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "降低启动时的内存占用，改善小米手环 11 偶尔无法打开游戏的问题。资源读取中断时会自动分段重试，内存紧张时仍可建桥和试车。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.1",
+      "file_name": "",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "降低启动时的内存占用，改善小米手环 11 偶尔无法打开游戏的问题。资源读取中断时会自动分段重试，内存紧张时仍可建桥和试车。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.1",
+      "file_name": "",
+      "versionCode": 19,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "降低启动时的内存占用，改善小米手环 11 偶尔无法打开游戏的问题。资源读取中断时会自动分段重试，内存紧张时仍可建桥和试车。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.polybridge2"
+      }
+    }
+  }
+}
